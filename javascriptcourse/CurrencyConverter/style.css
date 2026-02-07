@@ -1,0 +1,47 @@
+body{
+    font-family: 'Courier New',  Arial, "Baskerville Old Face", Vivaldi;
+    text-align: center;
+    margin: 0;
+    padding: 30px;
+    background-color: violet;
+}
+
+h1{
+    color: cyan;
+}
+
+input[type ="text"]{
+     padding: 30px;
+    font-size: 22px;
+    margin: 23px;
+    border-radius : 9px;
+    border :10px solid;
+    width: 250px;
+}
+
+button{
+    background-color: slateblue;
+    color: bisque;
+    border: none;
+    padding: 10px 40px;
+    font-size: 20px;
+    cursor: pointer;
+    background-radius: 5px;
+}
+
+button:hover{
+   background-color: yellow;
+}
+
+p{
+    font-size:20px;
+    font-weight: bold;
+    color: darkblue;
+    margin: 15px 0;
+}
+
+#converted{
+   color: darkgreen;
+    font-size: large;
+    font-weight: bold;
+}

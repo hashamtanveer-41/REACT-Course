@@ -1,0 +1,38 @@
+body{
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+    background-color: violet;
+}
+
+h1{
+    color: black;
+}
+
+input[type = "number"], 
+select{
+    padding: 10px;
+    marign: 10px;
+    border: 1px solid steelblue;
+    border-radius: 10px;
+    width: 200px;
+}
+
+button{
+    padding: 10px 30px;
+    background-color: blueviolet;
+    border: none;
+    color: rgb(0, 0, 0);
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: wheat;
+}
+
+p{
+    font-size: 20px;
+    margin: 21px;
+}

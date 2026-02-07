@@ -1,0 +1,59 @@
+.app-container{
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0, 0, 1);
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f9f9f9;
+}
+
+h1, h2{
+  text-align: center;
+  color: black;
+}
+
+.form-field{
+   margin-bottom: 10px;
+}
+
+label{
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: darkgrey;
+}
+
+input[type = "text"], select{
+  width: 100%;
+  padding: 10px;
+   border: 1px solid #ccc;
+   border-radius: 4px;
+   font-size: 16px;
+}
+
+input[type = "checkbox"]{
+  margin-right: 10px;
+}
+
+input[type = 'radio']{
+  margin-right: 5px;
+}
+
+.form-data{
+  margin-top: 30px;
+  padding: 10px;
+  background-color: #e9f7f9;
+  border: 1px solid #a3d2d6;
+  border-radius: 4px;
+}
+
+.form-data p{
+  font-size: 16px;
+  color: #555;
+}
+
+strong{
+  color: #333;
+}

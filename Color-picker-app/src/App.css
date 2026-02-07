@@ -1,0 +1,50 @@
+*{
+  margin: 0;  
+  padding: 0;
+}
+
+.app-container{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    padding-top: 10px;
+    margin: 0;
+    padding: 0px;
+    min-height: 100vh;
+    color: #f0f0f0;
+}
+
+h1{
+    color: #f0f0f0;
+}
+
+.color-palette{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.color-box{
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    border: 2px solid #fff;
+} 
+
+.custom-color-picker{
+    margin-top: 20px;
+}
+
+.custom-color-picker input{
+    margin-top: 20px;
+    border: none;
+    padding: 10px;
+    color: #fff;
+    cursor: pointer;
+}
+
+.custom-color-picker input:hover{
+    background-color: #555;
+}
+
+

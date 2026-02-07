@@ -1,0 +1,33 @@
+body{
+    font-family: Arial, Helvetica, SansSerif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+    background-color:brown ;
+}
+
+h1{
+    color: aqua;
+}
+
+button{
+    background-color: cyan;
+    color: bisque;border: none;
+    padding: 10px 20px;
+    margin: 20px;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 9px;
+    transition: background-color 0.5s;
+}
+
+button:hover{
+    background-color: darkgreen;
+}
+
+#color{
+    font-size: 12px;
+    font-weight: bold;
+    color: slateblue;
+    margin: 30px 2px;
+}
